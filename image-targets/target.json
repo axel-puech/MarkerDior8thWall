@@ -1,23 +1,23 @@
 {
-  "imagePath": "image-targets/target_luminance.png",
+  "imagePath": "image-targets/target_luminance.jpg",
   "metadata": null,
   "name": "target",
   "type": "PLANAR",
   "properties": {
-    "top": 0,
-    "left": 179,
-    "width": 1074,
-    "height": 1432,
+    "top": 1941,
+    "left": 1384,
+    "width": 1245,
+    "height": 1660,
     "isRotated": false,
-    "originalWidth": 1432,
-    "originalHeight": 1432
+    "originalWidth": 4284,
+    "originalHeight": 5712
   },
   "resources": {
-    "originalImage": "target_original.png",
-    "croppedImage": "target_cropped.png",
-    "thumbnailImage": "target_thumbnail.png",
-    "luminanceImage": "target_luminance.png"
+    "originalImage": "target_original.jpg",
+    "croppedImage": "target_cropped.jpg",
+    "thumbnailImage": "target_thumbnail.jpg",
+    "luminanceImage": "target_luminance.jpg"
   },
-  "created": 1775582348732,
-  "updated": 1775582348732
+  "created": 1775223527247,
+  "updated": 1775223527247
 }
