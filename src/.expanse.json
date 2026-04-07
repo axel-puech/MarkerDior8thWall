@@ -1,0 +1,254 @@
+{
+  "objects": {
+    "47699d9e-18a5-4f88-a4f9-b8be92e8f74a": {
+      "components": {},
+      "geometry": null,
+      "id": "47699d9e-18a5-4f88-a4f9-b8be92e8f74a",
+      "light": {
+        "type": "ambient"
+      },
+      "material": null,
+      "name": "Ambient Light",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "order": 0.4038940050501252
+    },
+    "a608ddd9-9379-464d-966f-5d8d8674c83c": {
+      "camera": {
+        "type": "perspective",
+        "xr": {
+          "desktop": "disabled",
+          "xrCameraType": "world",
+          "headset": "disabled",
+          "phone": "AR"
+        }
+      },
+      "components": {},
+      "geometry": null,
+      "id": "a608ddd9-9379-464d-966f-5d8d8674c83c",
+      "material": null,
+      "name": "Camera",
+      "position": [
+        0,
+        5,
+        5
+      ],
+      "rotation": [
+        -1.8412919444518387e-17,
+        0.9537169517857893,
+        -0.30070579621354565,
+        -5.839832572618051e-17
+      ],
+      "scale": [
+        0.9999998646558023,
+        0.9999999931513284,
+        0.9999998715044741
+      ],
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "order": 1.0308214152219775
+    },
+    "ac1989e3-3b71-49e2-a05f-e682aeb18c36": {
+      "components": {},
+      "geometry": null,
+      "id": "ac1989e3-3b71-49e2-a05f-e682aeb18c36",
+      "light": {
+        "intensity": 1,
+        "type": "directional"
+      },
+      "material": null,
+      "name": "Directional Light",
+      "position": [
+        20,
+        20,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "order": 0.6644431107322474
+    },
+    "5cb0b425-f357-4cdb-970a-ff890c34baea": {
+      "id": "5cb0b425-f357-4cdb-970a-ff890c34baea",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "Image Target",
+      "imageTarget": {
+        "name": "target"
+      },
+      "order": 2.464914533888615
+    },
+    "6859140c-4153-462c-9ed3-ebfc748e9138": {
+      "id": "6859140c-4153-462c-9ed3-ebfc748e9138",
+      "position": [
+        0,
+        -4.4224571239294446e-17,
+        0.03563210762795854
+      ],
+      "rotation": [
+        0.7071067811865474,
+        0,
+        0,
+        0.7071067811865477
+      ],
+      "scale": [
+        0.09288210698506866,
+        0.09288210698506866,
+        0.09288210698506866
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "5cb0b425-f357-4cdb-970a-ff890c34baea",
+      "components": {
+        "88816daf-262d-4c38-aabe-f706b6a43e6e": {
+          "id": "88816daf-262d-4c38-aabe-f706b6a43e6e",
+          "name": "rotate-animation",
+          "parameters": {
+            "toZ": 0,
+            "toY": 0,
+            "toX": 0,
+            "shortestPath": false,
+            "duration": 4000
+          }
+        }
+      },
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/cristal.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "cristal.glb",
+      "order": 3.9463642618598307
+    },
+    "845c19f0-9df4-4f9b-88db-8646cf6fa9eb": {
+      "id": "845c19f0-9df4-4f9b-88db-8646cf6fa9eb",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.7071067811865475,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        0.2685215886066049,
+        0.3419267054554918,
+        0.26852158860660497
+      ],
+      "geometry": {
+        "type": "cone",
+        "radius": 0.5,
+        "height": 1
+      },
+      "material": {
+        "type": "basic",
+        "color": "#FFFFFF"
+      },
+      "parentId": "5cb0b425-f357-4cdb-970a-ff890c34baea",
+      "components": {},
+      "name": "Cone",
+      "order": 5.211500451955929
+    },
+    "b8ce21b5-c57f-4d09-9472-1db86de6095c": {
+      "id": "b8ce21b5-c57f-4d09-9472-1db86de6095c",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        0.7381430089330338,
+        0.9322871380220513,
+        0.009497768000867882
+      ],
+      "geometry": {
+        "type": "box",
+        "depth": 1,
+        "height": 1,
+        "width": 1
+      },
+      "material": {
+        "type": "hider"
+      },
+      "parentId": "5cb0b425-f357-4cdb-970a-ff890c34baea",
+      "components": {},
+      "name": "Box",
+      "order": 6.660842555923489,
+      "shadow": {
+        "castShadow": true
+      }
+    }
+  },
+  "spaces": {
+    "88453035-dc0f-486d-868a-8ff7c2fda864": {
+      "id": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "name": "Default",
+      "activeCamera": "a608ddd9-9379-464d-966f-5d8d8674c83c",
+      "reflections": {
+        "type": "url",
+        "url": "https://cdn.8thwall.com/web/assets/envmap/basic_env_map-m9hqpneh.jpg"
+      }
+    }
+  },
+  "entrySpaceId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+  "runtimeVersion": {
+    "type": "version",
+    "level": "major",
+    "major": 2,
+    "minor": 0,
+    "patch": 0
+  }
+}
